@@ -1,0 +1,140 @@
+[
+ {
+  "plate": "world-test",
+  "tags": [
+   "wide",
+   "hero"
+  ]
+ },
+ {
+  "plate": "giant-profile",
+  "tags": [
+   "detail",
+   "hero"
+  ],
+  "prompt": "Medium wide shot of the colossal reclining stone figure's head in profile, eyes closed, lying on the dunes, cold blue starlight on smooth stone, mist pooling beneath"
+ },
+ {
+  "plate": "milky-way-dunes",
+  "tags": [
+   "wide",
+   "sky",
+   "sym"
+  ],
+  "prompt": "Extreme wide shot of an indigo dune sea under a brilliant arc of the Milky Way, a faint pale crescent ring low on the horizon"
+ },
+ {
+  "plate": "lantern-walker",
+  "tags": [
+   "figure",
+   "hero"
+  ],
+  "prompt": "Wide shot of a lone robed silhouette carrying a small amber lantern across moonless indigo dunes, a long trail of footprints behind"
+ },
+ {
+  "plate": "stone-palm",
+  "tags": [
+   "detail",
+   "hero"
+  ],
+  "prompt": "Medium shot of a colossal stone hand resting palm up on the sand, a tiny amber lantern glowing in its palm, starlight on the stone"
+ },
+ {
+  "plate": "stone-spheres",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Wide shot of enormous smooth stone spheres resting half-sunk in indigo dunes in a long row, starlight on their curves, low mist"
+ },
+ {
+  "plate": "mist-valley",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of a valley between indigo dunes filled with a sea of low mist under the stars"
+ },
+ {
+  "plate": "star-trails",
+  "tags": [
+   "sky",
+   "sym"
+  ],
+  "prompt": "Wide shot of circular star trails wheeling above a single standing stone arch in the indigo desert, long exposure"
+ },
+ {
+  "plate": "cave-mouth",
+  "tags": [
+   "wide",
+   "sym"
+  ],
+  "prompt": "Wide shot from inside a sapphire-blue sandstone cave looking out through its round mouth at the starry desert"
+ },
+ {
+  "plate": "indigo-silk",
+  "tags": [
+   "abstract",
+   "detail"
+  ],
+  "prompt": "Medium wide shot of a long panel of deep indigo silk floating slowly above the dunes in the night air, catching faint starlight"
+ },
+ {
+  "plate": "giants-aerial",
+  "tags": [
+   "wide",
+   "sym"
+  ],
+  "prompt": "Aerial view of several colossal reclining stone figures lying across the indigo dunes like a sleeping family, seen from high above at night, mist between them"
+ },
+ {
+  "plate": "amber-window",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Wide shot of a small round window glowing amber in a dark domed mud building alone in the indigo desert under the stars"
+ },
+ {
+  "plate": "sand-night",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Macro shot of fine sand grains sliding down a dune face at night, glinting cold blue in the starlight"
+ },
+ {
+  "plate": "crescent-arch",
+  "tags": [
+   "sky",
+   "hero"
+  ],
+  "prompt": "Extreme wide shot of a thin crescent moon rising inside a tall natural rock arch in the indigo desert, mist below"
+ },
+ {
+  "plate": "figure-shoulder",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Wide shot of a tiny robed figure sitting on the shoulder of the reclining stone giant, looking up at the Milky Way"
+ },
+ {
+  "plate": "caravan-night",
+  "tags": [
+   "figure",
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of a distant caravan of camels and robed silhouettes crossing an indigo dune ridge under the stars, a single amber lantern at its head"
+ },
+ {
+  "plate": "blue-dust",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Close-up of luminous blue dust drifting slowly in the dark like a nebula, with a single amber spark"
+ },
+ {
+  "plate": "dawn-hint",
+  "tags": [
+   "wide",
+   "sky"
+  ],
+  "prompt": "Extreme wide shot of the indigo desert with the faintest line of deep blue dawn on the horizon behind the reclining giant, stars fading"
+ }
+]

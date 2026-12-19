@@ -1,0 +1,133 @@
+[
+ {
+  "plate": "world-test",
+  "tags": [
+   "wide",
+   "hero"
+  ]
+ },
+ {
+  "plate": "ring-portal",
+  "tags": [
+   "hero"
+  ],
+  "prompt": "Wide shot of the colossal upright golden ring standing on blinding white dunes under a cobalt sky, a figure walking toward it, the gold catching hard sunlight"
+ },
+ {
+  "plate": "flamingos",
+  "tags": [
+   "sky",
+   "detail"
+  ],
+  "prompt": "Wide shot of a flock of coral-pink flamingos flying low over a turquoise salt lake, their reflections below, a white shore, cobalt sky"
+ },
+ {
+  "plate": "emerald-banners",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Low-angle wide shot of tall emerald-green silk banners rippling against a deep cobalt sky in hard noon sunlight"
+ },
+ {
+  "plate": "white-dunes",
+  "tags": [
+   "wide",
+   "sym"
+  ],
+  "prompt": "Extreme wide symmetrical shot of pure white gypsum dunes under a cobalt sky, sharp shadows"
+ },
+ {
+  "plate": "lake-aerial",
+  "tags": [
+   "sym",
+   "abstract"
+  ],
+  "prompt": "Aerial view of a turquoise salt lake with white salt patterns and a flock of pink flamingos forming a curve"
+ },
+ {
+  "plate": "two-walkers",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Wide shot of two tiny robed figures in white walking across the blinding white dunes, their short noon shadows beneath them, cobalt sky"
+ },
+ {
+  "plate": "ring-flat",
+  "tags": [
+   "sym"
+  ],
+  "prompt": "Top-down aerial view of the golden ring lying flat on white sand like a giant circle, the shadows of two figures at its edge"
+ },
+ {
+  "plate": "mirage",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of a shimmering heat mirage over the white desert horizon, the golden ring floating in it"
+ },
+ {
+  "plate": "emerald-macro",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Close-up of emerald silk rippling in hot wind against a cobalt sky, sunlight glinting on its folds"
+ },
+ {
+  "plate": "ring-sculpture",
+  "tags": [
+   "hero"
+  ],
+  "prompt": "Wide shot of a colossal smooth white abstract sculpture of interlocking rings standing on the dunes, cobalt sky, hard light"
+ },
+ {
+  "plate": "mineral-pools",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Wide shot of the white salt shore of the turquoise lake with coral-pink mineral pools in geometric shapes, hard noon light"
+ },
+ {
+  "plate": "dancers-white",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Wide shot of dancer silhouettes in flowing white and emerald robes leaping on the white dunes under a cobalt sky"
+ },
+ {
+  "plate": "zenith",
+  "tags": [
+   "sky",
+   "sym"
+  ],
+  "prompt": "Low-angle shot looking straight up at the blazing noon sun in a cobalt sky, framed by the golden ring above"
+ },
+ {
+  "plate": "oasis-noon",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Wide shot of a cluster of emerald palms around a turquoise pool in the white desert, hard noon light, sharp shadows"
+ },
+ {
+  "plate": "gypsum-macro",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Macro shot of white gypsum crystals glittering in hard sunlight with turquoise reflections"
+ },
+ {
+  "plate": "flamingo-mirror",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Medium shot of a single coral-pink flamingo standing in turquoise shallows, perfectly mirrored, a white background"
+ },
+ {
+  "plate": "banner-avenue",
+  "tags": [
+   "sym",
+   "wide"
+  ],
+  "prompt": "Extreme wide symmetrical shot of an avenue of tall emerald banners leading across the white dunes to the golden ring"
+ }
+]

@@ -1,0 +1,151 @@
+[
+ {
+  "plate": "world-test",
+  "tags": [
+   "wide",
+   "hero"
+  ]
+ },
+ {
+  "plate": "sun-acacia",
+  "tags": [
+   "sky",
+   "hero"
+  ],
+  "prompt": "Extreme wide shot of a gigantic setting sun sinking behind a lone flat-topped acacia on the savanna, the sky molten gold and crimson"
+ },
+ {
+  "plate": "dancers-fire",
+  "tags": [
+   "figure",
+   "hero"
+  ],
+  "prompt": "Wide shot of dancer silhouettes leaping around a tall bonfire at dusk, sparks spiralling up into a deep plum sky"
+ },
+ {
+  "plate": "masks-fire",
+  "tags": [
+   "detail",
+   "hero"
+  ],
+  "prompt": "Medium shot of colossal bronze ceremonial masks standing at the edge of the firelight, flames reflected in their polished surfaces"
+ },
+ {
+  "plate": "embers",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Close-up of glowing embers and sparks rising and swirling into a dark plum sky"
+ },
+ {
+  "plate": "elephants",
+  "tags": [
+   "wide",
+   "figure"
+  ],
+  "prompt": "Extreme wide shot of a herd of elephants walking in silhouette across the savanna against a crimson and gold sunset"
+ },
+ {
+  "plate": "grass-gold",
+  "tags": [
+   "abstract",
+   "detail"
+  ],
+  "prompt": "Close-up of tall savanna grass glowing molten gold in the last sunlight, seed heads backlit"
+ },
+ {
+  "plate": "drummers",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Wide shot of seated drummers in a ring around the fire, their silhouettes rim-lit orange, drums glowing"
+ },
+ {
+  "plate": "aerial-ring",
+  "tags": [
+   "sym"
+  ],
+  "prompt": "Aerial view of the savanna at dusk, the bonfire a bright point at the centre of a ring of dancers, long shadows"
+ },
+ {
+  "plate": "crimson-silk",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Medium wide shot of a long crimson silk cloth flying through the warm dusk air above the dancers, lit by firelight"
+ },
+ {
+  "plate": "rock-figure",
+  "tags": [
+   "figure",
+   "hero"
+  ],
+  "prompt": "Wide shot of a rocky outcrop on the savanna silhouetted against a huge orange sun, a lone figure standing on top"
+ },
+ {
+  "plate": "dust-dance",
+  "tags": [
+   "figure",
+   "abstract"
+  ],
+  "prompt": "Wide shot of golden dust kicked up by dancers hanging in the low sunlight, silhouettes moving within it"
+ },
+ {
+  "plate": "flames",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Close-up of the flames of the bonfire licking upward, deep orange and gold, sparks flying"
+ },
+ {
+  "plate": "giraffes",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of two giraffes in silhouette crossing in front of the enormous setting sun"
+ },
+ {
+  "plate": "lanterns",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Wide shot of strings of warm lanterns hanging between poles over a gathering of silhouettes dancing under the first stars"
+ },
+ {
+  "plate": "stars-glow",
+  "tags": [
+   "sky",
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of a night sky full of stars above the savanna, the glow of the bonfire on the horizon, sparks rising"
+ },
+ {
+  "plate": "mask-close",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Close-up of a polished bronze ceremonial mask with closed eyes, firelight flickering across its surface"
+ },
+ {
+  "plate": "plum-dusk",
+  "tags": [
+   "wide",
+   "sky"
+  ],
+  "prompt": "Extreme wide shot of the savanna just after sunset, the sky deep plum and crimson, acacia silhouettes and the first evening star"
+ },
+ {
+  "plate": "fire-ring",
+  "tags": [
+   "sym"
+  ],
+  "prompt": "Top-down aerial view of a perfect ring of small fires on dark savanna ground with dancers moving between them"
+ },
+ {
+  "plate": "drum-hands",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Close-up of hands striking a large drum skin in firelight, motion blur, sparks in the air"
+ }
+]

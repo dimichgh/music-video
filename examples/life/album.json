@@ -1,0 +1,211 @@
+{
+ "album": "Life",
+ "artist": "dimasmusic",
+ "channel": "youtube.com/@d-mass-music",
+ "channel_handle": "@d-mass-music",
+ "album_video": "https://youtu.be/YeMPfGKDtqA",
+ "youtube": {
+  "token": "~/.config/songfilm/youtube-token-d-mass-music.json"
+ },
+ "style": "cinematic Afro-surrealist fine-art photograph, monumental scale, minimal composition with vast negative space, soft atmospheric haze and volumetric light, rich film colour, shot on medium-format film, subtle grain, every figure a distant silhouette with no visible face",
+ "no_text": "no text, no letters, no logos",
+ "device": "the ring: a glowing circle of light in every world (eclipse corona, moon halo, cloud opening, arch and its reflection, bronze sun ring, circular window, golden portal, the ring of dancers around the fire); it breathes with the kick",
+ "clip_tail": " Keep the composition, colours and light of the image exactly. Every person stays a distant silhouette with no visible face. Steady light, no flashes. Silent, no speech. One continuous shot, no cuts. No text, letters, logos or watermarks.",
+ "hero": {
+  "045-i-come-to-me": "ring-moon"
+ },
+ "project_defaults": {
+  "artist_on_project": "dimasmusic",
+  "look": {
+   "mode": "native",
+   "density": "sparse",
+   "texture": "medium-format film, subtle grain"
+  },
+  "plates": {
+   "provider": "openai",
+   "openai_quality": "high"
+  },
+  "budget": {
+   "usd_target": 2.75,
+   "usd_cap": 3.3,
+   "confirm_over_usd": 1
+  }
+ },
+ "text": {
+  "look": "Golden Hour Ritual: sun-soaked Afro-surreal dreamscapes, monumental bronze and stone, silk on the wind and far-off dancers, with a ring of light in every world that breathes with the kick. Across the album the light moves from a violet storm at night, through dawn, to a firelit golden hour.",
+  "credits": "🎧 Music: {artist}\n💿 Album: {album}\n🎬 Visuals: {artist}",
+  "end_credit": [
+   "From the album “{album}” by {artist}",
+   "{channel}",
+   "© 2026 All rights reserved."
+  ],
+  "film_title": "{title} — {artist} | Afro House · album “{album}”",
+  "film_intro": "{title} — an afro and deep house visual by {artist}. Track {n} from the album “{album}”, {bpm} BPM. In this world: {hour}.",
+  "film_album_link": "Full album, all nine tracks in one video: {album_video}",
+  "film_hashtags": "#{artist} {tag} #AfroHouse #DeepHouse #HouseMusic #Visualizer #MusicVideo #LifeAlbum",
+  "film_tags": [
+   "{artist}",
+   "afro house",
+   "deep house",
+   "house music",
+   "visualizer",
+   "music video",
+   "{title_lower}",
+   "{album_lower} album"
+  ],
+  "short_title": "{title} — {artist} #shorts",
+  "short_intro": "{title} — afro and deep house by {artist}. Track {n} from the album “{album}”.",
+  "short_album_link": "Full album: {album_video}",
+  "short_hashtags": "#shorts #AfroHouse #DeepHouse #{artist} {tag}",
+  "short_tags": [
+   "{artist}",
+   "afro house",
+   "deep house",
+   "shorts",
+   "{title_lower}"
+  ],
+  "album_title": "{album} — Full Album | {artist} · Afro House & Deep House visual album",
+  "album_intro": "“{album}”, the full album by {artist} as one continuous visual journey: nine afro and deep house tracks, nine worlds, 45 minutes. Put it on and let it run.",
+  "album_hashtags": "#{artist} #LifeAlbum #AfroHouse #DeepHouse #HouseMusic #FullAlbum #VisualAlbum #Visualizer",
+  "album_tags": [
+   "{artist}",
+   "life album",
+   "full album",
+   "visual album",
+   "afro house",
+   "deep house",
+   "house music",
+   "afro house mix",
+   "deep house mix",
+   "visualizer"
+  ]
+ },
+ "tracks": {
+  "01-without-warning": {
+   "n": "01",
+   "hour": "storm-violet night",
+   "palette": [
+    "#1a0f2e",
+    "#5b2a86",
+    "#c13fa8",
+    "#e8e2ff"
+   ],
+   "particles": "sand",
+   "ring": "a violet eclipse corona in the storm clouds",
+   "test": "Extreme wide shot of an endless plain of black volcanic sand at night under a towering violet thunderstorm, a colossal weathered bronze head of a woman with closed eyes rising from the sand in the middle distance, lit from above by a magenta-white glow of lightning inside the clouds, a thin luminous ring of violet light hanging in the storm clouds behind it like an eclipse corona, long ribbons of crimson silk whipping in the wind across the foreground, two tiny silhouettes of dancers on a far ridge, palette of deep violet, magenta and black with silver highlights",
+   "suffix": "violet storm light at night, palette of deep violet, magenta and black with silver highlights"
+  },
+  "02-beneath-the-weight": {
+   "n": "02",
+   "hour": "deep indigo night",
+   "palette": [
+    "#070b24",
+    "#1d2c6b",
+    "#4a6fb5",
+    "#f2b25c"
+   ],
+   "particles": "motes",
+   "ring": "a faint pale crescent ring low on the horizon",
+   "test": "Extreme wide shot of a vast indigo desert at deep night beneath a dense band of the Milky Way, a colossal reclining stone figure lying across the dunes like a sleeping giant, its smooth surfaces catching cold blue starlight, low mist pooling in the hollows, one small warm amber lantern glowing at its base, a faint pale crescent ring of light low on the horizon, a single tiny robed silhouette walking at its feet for scale, palette of indigo, sapphire and slate with one amber accent",
+   "suffix": "deep night lit by cold starlight, palette of indigo, sapphire and slate with one warm amber accent"
+  },
+  "03-into-the-unknown": {
+   "n": "03",
+   "hour": "moonlit silver",
+   "palette": [
+    "#0b0f17",
+    "#3a4659",
+    "#9fb2c8",
+    "#f4f6fa"
+   ],
+   "particles": "mist",
+   "ring": "the full moon's halo",
+   "test": "Extreme wide shot of an endless silver salt flat at night under a huge full moon wrapped in a luminous halo ring, a long colonnade of towering sandstone arches receding in perspective into a wall of pale fog, a lone caravan of three robed silhouettes and a camel walking toward the fog far away, the smooth white salt ground glowing under the moon, palette of silver, pearl, steel blue and soft black",
+   "suffix": "cold moonlight and pale fog, palette of silver, pearl, steel blue and soft black"
+  },
+  "04-not-yet": {
+   "n": "04",
+   "hour": "blue hour",
+   "palette": [
+    "#0e1c3d",
+    "#2e4f8f",
+    "#d9a441",
+    "#f3e3b5"
+   ],
+   "particles": "grass-seeds",
+   "ring": "a ring-shaped opening in the clouds glowing pale gold",
+   "test": "Extreme wide shot of a windswept highland plateau at blue hour, tall golden grass streaming hard in a strong wind, a circle of colossal standing stones on the crest, enormous banners of saffron and indigo cloth flying straight out from tall poles, three horses galloping far across the plateau, the first warm sliver of light on the horizon and a ring-shaped opening in the clouds glowing pale gold, palette of cobalt blue, slate and saffron",
+   "suffix": "blue hour with the first warm light on the horizon, palette of cobalt blue, slate and saffron"
+  },
+  "045-i-come-to-me": {
+   "n": "4.5",
+   "hour": "lavender dusk",
+   "palette": [
+    "#2b2140",
+    "#8c7bb8",
+    "#e9b7c6",
+    "#fbe9dc"
+   ],
+   "particles": "motes",
+   "ring": "a stone arch and its reflection closing into one circle",
+   "test": "Extreme wide shot of a mirror-still shallow salt lake at dusk reflecting a lavender and rose sky, a tall pale stone semicircular arch standing in the water so that it and its reflection form one perfect glowing ring, a lone figure in flowing white robes standing far away at the water's edge, soft pastel light, gentle low mist on the water, perfect symmetry, palette of lavender, rose quartz, pearl and soft peach",
+   "suffix": "soft pastel dusk light, palette of lavender, rose quartz, pearl and soft peach"
+  },
+  "05-the-first-light": {
+   "n": "05",
+   "hour": "gold sunrise",
+   "palette": [
+    "#3b1d0e",
+    "#c2571a",
+    "#f2a541",
+    "#ffe9b0"
+   ],
+   "particles": "dust",
+   "ring": "a colossal bronze ring framing the rising sun",
+   "test": "Extreme wide shot of the first sunrise over an ocean of rolling red-gold dunes, the sun a blazing disc just clearing the horizon inside a colossal bronze ring sculpture standing on the far dune crest, long blue shadows raking across the sand ridges, golden haze, a line of dancer silhouettes with raised arms on a near ridge, a flock of birds crossing the sky, palette of gold, apricot, burnt orange and soft blue shadow",
+   "suffix": "the first light of sunrise with long shadows and golden haze, palette of gold, apricot, burnt orange and soft blue shadow"
+  },
+  "055-i-keep-me": {
+   "n": "5.5",
+   "hour": "soft terracotta morning",
+   "palette": [
+    "#4a2417",
+    "#b5603a",
+    "#e8b48a",
+    "#fbefdc"
+   ],
+   "particles": "motes",
+   "ring": "a circular window pouring morning light",
+   "test": "Wide shot inside a sunlit courtyard of a monumental terracotta mud-brick palace in Sahelian style, smooth rounded adobe walls with palm-wood beams, a large perfectly circular window in the far wall pouring a shaft of warm morning light across the floor, long panels of pale saffron and cream silk hanging and gently moving, shadows of palm leaves on the walls, a still pool of water reflecting the circle of light, one small robed figure seated far in the shade, palette of terracotta, peach, cream and soft gold",
+   "suffix": "warm soft morning light, palette of terracotta, peach, cream and soft gold"
+  },
+  "06-more-than-before": {
+   "n": "06",
+   "hour": "white noon",
+   "palette": [
+    "#0d2a6b",
+    "#1f7a5a",
+    "#f4f1ea",
+    "#e9a35f"
+   ],
+   "particles": "heat",
+   "ring": "a colossal upright golden ring standing as a portal",
+   "test": "Extreme wide shot of a blinding white gypsum desert at high noon under a deep cobalt sky, a colossal upright golden ring standing on the dunes like a portal, through it a turquoise salt lake with a flock of pink flamingos taking flight, long emerald-green silk banners rippling in the hot wind in the foreground, heat shimmer on the horizon, tiny silhouettes of two figures walking toward the ring, crisp hard sunlight, palette of white, cobalt, emerald, gold and coral pink",
+   "suffix": "hard bright noon sunlight, palette of white, cobalt, emerald, gold and coral pink"
+  },
+  "07-what-a-life": {
+   "n": "07",
+   "hour": "golden hour into firelit night",
+   "palette": [
+    "#2a0f1f",
+    "#8f1d2c",
+    "#e0782a",
+    "#ffd27a"
+   ],
+   "particles": "embers",
+   "ring": "the ring of dancers around the fire, under a setting sun disc",
+   "test": "Extreme wide shot of an African savanna at golden hour, a gigantic setting sun sinking behind a ridge of flat-topped acacia silhouettes, in the foreground a wide circle of dancer silhouettes around a tall bonfire whose sparks rise into the darkening sky, colossal bronze ceremonial masks standing at the edge of the circle catching the firelight, warm dust in the air, palette of molten gold, crimson, amber and deep plum dusk",
+   "suffix": "golden hour turning to firelit night, palette of molten gold, crimson, amber and deep plum"
+  }
+ }
+}

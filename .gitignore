@@ -1,0 +1,13 @@
+# local environment, built tools and caches (setup.sh recreates them)
+.venv/
+bin/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+# machine-specific settings and secrets: never commit
+settings.local.json
+*.env
+.env*
+keys.env
+*token*.json

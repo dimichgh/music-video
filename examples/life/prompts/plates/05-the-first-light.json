@@ -1,0 +1,136 @@
+[
+ {
+  "plate": "world-test",
+  "tags": [
+   "wide",
+   "hero"
+  ]
+ },
+ {
+  "plate": "ring-sun",
+  "tags": [
+   "hero",
+   "sym"
+  ],
+  "prompt": "Wide shot of the colossal bronze ring sculpture on the dune crest with the rising sun blazing exactly inside it, golden haze, long shadows"
+ },
+ {
+  "plate": "dune-ridges",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of rolling red-gold dune ridges at sunrise, razor-sharp crests, deep blue shadows in the troughs"
+ },
+ {
+  "plate": "dancers-arms",
+  "tags": [
+   "figure",
+   "hero"
+  ],
+  "prompt": "Wide shot of a line of dancer silhouettes with raised arms on a near dune ridge against the blazing sunrise"
+ },
+ {
+  "plate": "birds-sun",
+  "tags": [
+   "sky"
+  ],
+  "prompt": "Wide shot of a flock of birds crossing in front of the huge rising sun over the dunes, golden haze"
+ },
+ {
+  "plate": "sand-stream",
+  "tags": [
+   "abstract",
+   "detail"
+  ],
+  "prompt": "Close-up of golden sand streaming off a dune crest in the morning wind, backlit by the low sun so every grain glows"
+ },
+ {
+  "plate": "long-shadow",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Wide shot of a lone robed figure on a dune crest casting an enormously long blue shadow down the slope at sunrise"
+ },
+ {
+  "plate": "bronze-heads",
+  "tags": [
+   "detail",
+   "hero"
+  ],
+  "prompt": "Wide shot of three colossal polished bronze heads with closed eyes half buried in red-gold sand, the sunrise lighting their faces gold"
+ },
+ {
+  "plate": "gold-silk",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Medium wide shot of a long gold silk cloth floating and rippling in the air above the dunes, the rising sun shining through it"
+ },
+ {
+  "plate": "aerial-dunes",
+  "tags": [
+   "wide",
+   "sym"
+  ],
+  "prompt": "Aerial view looking down on endless red-gold dune ridges at sunrise, their shadows forming flowing patterns, a tiny caravan crossing"
+ },
+ {
+  "plate": "sun-edge",
+  "tags": [
+   "sky",
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of the sun's first edge breaking the horizon over a flat sea of dunes, a bright starburst, apricot sky"
+ },
+ {
+  "plate": "drummers-dawn",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Wide shot of silhouettes of drummers seated in a semicircle on a dune at sunrise, large drums, dust in the golden air"
+ },
+ {
+  "plate": "oasis-mirror",
+  "tags": [
+   "sym"
+  ],
+  "prompt": "Wide shot of a small still oasis pool between dunes reflecting the sunrise and the bronze ring on the ridge"
+ },
+ {
+  "plate": "footprints",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Low-angle close-up of a line of footprints climbing a sunlit dune toward the bright sky"
+ },
+ {
+  "plate": "golden-mist",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of morning mist lying in the dune valleys glowing gold as the sun rises, the ridges emerging like islands"
+ },
+ {
+  "plate": "dancer-spin",
+  "tags": [
+   "figure",
+   "detail"
+  ],
+  "prompt": "Medium shot of a dancer silhouette spinning with an apricot cloth flaring around them against the sun, no face visible"
+ },
+ {
+  "plate": "light-rays",
+  "tags": [
+   "wide",
+   "sky"
+  ],
+  "prompt": "Wide shot of shafts of golden sunlight raking through dust above the dunes, the bronze ring glowing on the horizon"
+ },
+ {
+  "plate": "dunes-v",
+  "tags": [
+   "sym"
+  ],
+  "prompt": "Extreme wide symmetrical shot of two great dunes framing the rising sun between them, a perfect V of light"
+ }
+]

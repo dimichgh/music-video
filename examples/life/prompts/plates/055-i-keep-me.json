@@ -1,0 +1,136 @@
+[
+ {
+  "plate": "world-test",
+  "tags": [
+   "wide",
+   "hero"
+  ]
+ },
+ {
+  "plate": "window-beam",
+  "tags": [
+   "hero",
+   "sym"
+  ],
+  "prompt": "Wide shot of a perfectly circular window in a smooth terracotta adobe wall, a strong shaft of morning light pouring through it into a dim hall, dust motes in the beam"
+ },
+ {
+  "plate": "courtyard-aerial",
+  "tags": [
+   "sym",
+   "wide"
+  ],
+  "prompt": "Top-down aerial view into a square terracotta courtyard with a round pool at its centre reflecting the sky, palm shadows across the walls"
+ },
+ {
+  "plate": "silk-corridor",
+  "tags": [
+   "wide",
+   "sym"
+  ],
+  "prompt": "Wide shot down a long adobe corridor hung with pale saffron and cream silk panels gently moving, warm morning light from openings along the side"
+ },
+ {
+  "plate": "palm-shadows",
+  "tags": [
+   "abstract",
+   "detail"
+  ],
+  "prompt": "Close-up of the shadows of palm fronds moving across a smooth terracotta wall in warm morning light"
+ },
+ {
+  "plate": "figure-seated",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Wide shot of a small robed figure seated cross-legged in the shade of a terracotta arch, a shaft of sunlight on the floor before them, peaceful"
+ },
+ {
+  "plate": "pool-mirror",
+  "tags": [
+   "sym",
+   "hero"
+  ],
+  "prompt": "Wide symmetrical shot of a long still reflecting pool in the courtyard mirroring the round window and the terracotta walls"
+ },
+ {
+  "plate": "adobe-towers",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Wide shot of the palace's rounded mud-brick towers with protruding palm-wood beams against a soft pale morning sky"
+ },
+ {
+  "plate": "stair-skylight",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Wide shot of a curving terracotta staircase with soft morning light falling down it from a round skylight"
+ },
+ {
+  "plate": "water-jars",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Medium shot of tall terracotta water jars standing in a row along a sunlit wall, soft shadows"
+ },
+ {
+  "plate": "silk-macro",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Close-up of cream and saffron silk moving softly in a warm breeze, sunlight glowing through the cloth"
+ },
+ {
+  "plate": "garden-court",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Wide shot of an inner garden courtyard with date palms and a round fountain, terracotta walls, small birds drinking at the fountain, morning light"
+ },
+ {
+  "plate": "doorways",
+  "tags": [
+   "sym"
+  ],
+  "prompt": "Wide symmetrical shot looking through a sequence of rounded terracotta doorways, one inside the other, leading to a bright garden"
+ },
+ {
+  "plate": "figure-window",
+  "tags": [
+   "figure",
+   "hero"
+  ],
+  "prompt": "Wide shot of a robed figure in silhouette standing in front of the great circular window, the morning light behind them"
+ },
+ {
+  "plate": "rooftops",
+  "tags": [
+   "wide",
+   "sky"
+  ],
+  "prompt": "Extreme wide shot from the palace rooftop over a town of terracotta domes and towers in soft morning haze"
+ },
+ {
+  "plate": "dust-beam",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Close-up of golden dust motes hanging in a shaft of morning light against a dim terracotta wall"
+ },
+ {
+  "plate": "loom",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Medium shot of a large wooden loom holding a half-woven textile in saffron, terracotta and cream patterns, morning light"
+ },
+ {
+  "plate": "lattice",
+  "tags": [
+   "sym",
+   "abstract"
+  ],
+  "prompt": "Wide shot of geometric lattice shadows from a carved screen falling across a terracotta floor and a still pool"
+ }
+]

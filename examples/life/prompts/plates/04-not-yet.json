@@ -1,0 +1,138 @@
+[
+ {
+  "plate": "world-test",
+  "tags": [
+   "wide",
+   "hero"
+  ]
+ },
+ {
+  "plate": "banners-close",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Medium wide shot of enormous saffron and indigo cloth banners snapping straight out in a strong wind from tall poles, a blue-hour sky behind"
+ },
+ {
+  "plate": "horses-gallop",
+  "tags": [
+   "figure",
+   "detail"
+  ],
+  "prompt": "Wide shot of three dark horses galloping across a windswept plateau of golden grass at blue hour, manes streaming, seed fluff in the air"
+ },
+ {
+  "plate": "stones-low",
+  "tags": [
+   "hero"
+  ],
+  "prompt": "Low-angle wide shot looking up at colossal standing stones in a circle on the crest of a hill, tall grass streaming around their feet, the sky deep cobalt with a pale gold ring-shaped opening in the clouds"
+ },
+ {
+  "plate": "grass-macro",
+  "tags": [
+   "abstract",
+   "detail"
+  ],
+  "prompt": "Close-up of tall golden grass bending hard in the wind, seed heads glowing in the last warm light, a cobalt sky soft behind"
+ },
+ {
+  "plate": "cloud-ring",
+  "tags": [
+   "sky",
+   "sym"
+  ],
+  "prompt": "Extreme wide shot of a vast ring-shaped opening in heavy cobalt clouds glowing pale gold at its edges above a dark plateau"
+ },
+ {
+  "plate": "figure-ridge",
+  "tags": [
+   "figure",
+   "hero"
+  ],
+  "prompt": "Wide shot from behind of a lone figure standing on a high ridge in a saffron cloak that streams out sideways in the wind, looking over a valley at blue hour"
+ },
+ {
+  "plate": "plateau-aerial",
+  "tags": [
+   "wide",
+   "sym"
+  ],
+  "prompt": "Aerial view of the windswept plateau at blue hour, the circle of standing stones a tiny ring on the crest, waves of wind moving through the golden grass"
+ },
+ {
+  "plate": "saffron-sky",
+  "tags": [
+   "abstract",
+   "sky"
+  ],
+  "prompt": "Wide shot of a single enormous saffron silk cloth flying free high in the cobalt sky above the plateau, catching the first warm light"
+ },
+ {
+  "plate": "dancers-stones",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Wide shot of a ring of dancer silhouettes in flowing indigo robes on the hilltop among the standing stones, robes flaring in the wind, blue-hour sky"
+ },
+ {
+  "plate": "horizon-sliver",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of the plateau's far edge with the first thin sliver of warm saffron light on the horizon under a deep cobalt sky, three tiny riders"
+ },
+ {
+  "plate": "carved-stone",
+  "tags": [
+   "detail",
+   "hero"
+  ],
+  "prompt": "Medium shot of a colossal standing stone carved with a calm abstract face, wind-blown grass at its base, cobalt light"
+ },
+ {
+  "plate": "seed-wind",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Close-up of golden seed fluff and dust streaming sideways through the air against a deep blue background, backlit"
+ },
+ {
+  "plate": "horse-ridge",
+  "tags": [
+   "figure",
+   "hero"
+  ],
+  "prompt": "Wide shot of a single horse standing still on a ridge, silhouetted against a cobalt and saffron sky, its mane blowing"
+ },
+ {
+  "plate": "banner-avenue",
+  "tags": [
+   "sym",
+   "wide"
+  ],
+  "prompt": "Extreme wide symmetrical shot of a long avenue of tall poles with streaming saffron and indigo banners leading to the stone circle on the horizon"
+ },
+ {
+  "plate": "blue-ridges",
+  "tags": [
+   "wide",
+   "sky"
+  ],
+  "prompt": "Extreme wide shot of layered cobalt mountain ridges at blue hour, mist in the valleys, a warm glow behind the furthest ridge"
+ },
+ {
+  "plate": "drums-grass",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Medium shot of large hand drums wrapped in saffron cloth standing in the grass beside the stones, blue hour"
+ },
+ {
+  "plate": "grass-sea",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of an endless golden grassland rippling in waves under a deep cobalt sky, a ring of pale light in the clouds"
+ }
+]

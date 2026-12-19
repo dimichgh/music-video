@@ -1,0 +1,149 @@
+[
+ {
+  "plate": "world-test",
+  "tags": [
+   "wide",
+   "hero"
+  ]
+ },
+ {
+  "plate": "storm-corona",
+  "tags": [
+   "wide",
+   "sky",
+   "hero",
+   "sym"
+  ],
+  "prompt": "Extreme wide shot of a vast violet thunderhead over a black sand plain, a perfect luminous ring of violet light glowing inside the clouds like an eclipse corona, faint veins of lightning inside the cloud"
+ },
+ {
+  "plate": "bronze-head-close",
+  "tags": [
+   "detail",
+   "hero"
+  ],
+  "prompt": "Medium close-up of a colossal weathered bronze head of a woman with closed eyes rising from black sand, the storm-lit metal catching magenta light, sand streaming across its cheek in the wind"
+ },
+ {
+  "plate": "silk-storm",
+  "tags": [
+   "abstract",
+   "detail"
+  ],
+  "prompt": "Wide shot of long ribbons of crimson silk whipping and twisting in a violent wind above black dunes, lit from behind by violet lightning glow"
+ },
+ {
+  "plate": "dancers-ridge",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Extreme wide shot of a line of dancer silhouettes on the crest of a black dune, arms flung up, against a sky of violet storm light"
+ },
+ {
+  "plate": "obsidian-monoliths",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Wide shot of a field of tall polished obsidian monoliths standing in black sand, each reflecting magenta lightning, receding into violet haze"
+ },
+ {
+  "plate": "sand-macro",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Macro shot of black volcanic sand ripples with grains streaming in the wind, glints of violet and silver light on every grain"
+ },
+ {
+  "plate": "walker-storm",
+  "tags": [
+   "figure",
+   "hero"
+  ],
+  "prompt": "Wide shot from behind of a lone figure in a flowing dark robe walking toward the bronze head in the distance, the robe and a crimson scarf streaming sideways in the wind, violet storm sky"
+ },
+ {
+  "plate": "drummers-plain",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Wide shot of distant silhouettes of drummers seated in a ring on the black plain, magenta light flaring in the clouds above them"
+ },
+ {
+  "plate": "crimson-banners",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Low-angle wide shot of tall crimson banners on black poles snapping in the storm wind against swirling violet clouds"
+ },
+ {
+  "plate": "mirror-pool",
+  "tags": [
+   "sym",
+   "wide"
+  ],
+  "prompt": "Wide shot of a still black pool in the volcanic sand reflecting the violet ring of light in the storm clouds, a perfect reflection"
+ },
+ {
+  "plate": "mask-ring",
+  "tags": [
+   "wide",
+   "hero",
+   "sym"
+  ],
+  "prompt": "Wide shot of a ring of colossal bronze masks standing upright around a circle of black sand, lit by violet storm light, wind-blown sand between them"
+ },
+ {
+  "plate": "aerial-plain",
+  "tags": [
+   "wide",
+   "sym"
+  ],
+  "prompt": "Aerial view high above the black sand plain at night, the storm's violet glow lighting the clouds below, the ring of bronze masks a tiny circle far down"
+ },
+ {
+  "plate": "silver-vortex",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Close-up of glittering silver dust swirling in a slow vortex against a black and violet background, lit by flashes of distant light"
+ },
+ {
+  "plate": "dancer-spin",
+  "tags": [
+   "figure",
+   "detail"
+  ],
+  "prompt": "Medium shot of a dancer in silhouette mid-spin, a long crimson cloth flaring out around them, backlit by violet lightning glow, no face visible"
+ },
+ {
+  "plate": "horizon-glow",
+  "tags": [
+   "wide",
+   "sky"
+  ],
+  "prompt": "Extreme wide shot of the black plain with the storm opening on the far horizon into a band of electric magenta light, the bronze head a small shape far away"
+ },
+ {
+  "plate": "storm-eye",
+  "tags": [
+   "sky",
+   "sym"
+  ],
+  "prompt": "Extreme wide shot looking up into the centre of a circular violet storm cloud, a calm eye of silver starlight in the middle"
+ },
+ {
+  "plate": "dune-shaft",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Wide shot of sweeping black dunes with a single shaft of silver light falling through the violet clouds onto their crests"
+ },
+ {
+  "plate": "silk-macro",
+  "tags": [
+   "abstract",
+   "detail"
+  ],
+  "prompt": "Close-up of crimson silk rippling violently in the wind, violet light sliding along its folds against black"
+ }
+]

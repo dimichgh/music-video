@@ -1,0 +1,95 @@
+{
+ "01-without-warning": [
+  [
+   "silk-storm",
+   "bytedance/seedance-2.0",
+   "Long ribbons of crimson silk ripple, twist and unfurl slowly through the violet storm sky in the wind; the storm clouds churn slowly and glow softly from within with a steady magenta light; a tiny silhouette stands on the dark ridge. The camera drifts slowly. Graceful slow motion, no lightning strikes."
+  ],
+  [
+   "dancer-spin",
+   "google/veo-3.1-fast",
+   "A lone dancer silhouette in a long crimson dress spins slowly on the wet black sand, the dress flaring out in a wide arc and settling again, reflections moving in the shallow water; the storm clouds glow a steady violet behind. The camera slowly circles. No lightning strikes."
+  ]
+ ],
+ "02-beneath-the-weight": [
+  [
+   "caravan-night",
+   "google/veo-3.1-fast",
+   "A caravan of camels and robed riders walks slowly along the dark dune ridge under the Milky Way, one small warm lantern swaying at the front; the stars twinkle gently and a thin mist drifts low over the dunes. The camera tracks slowly sideways."
+  ],
+  [
+   "lantern-walker",
+   "google/veo-3.1-fast",
+   "A lone robed figure walks slowly away across the indigo dunes carrying a small warm lantern that sways and flickers gently, leaving footprints in the sand; fine sand drifts in the night wind; the Milky Way glows overhead. The camera follows slowly."
+  ]
+ ],
+ "03-into-the-unknown": [
+  [
+   "fog-wall",
+   "google/veo-3.1-fast",
+   "The towering wall of pale fog rolls and billows slowly forward across the silver salt flat under the full moon; mist curls and drifts over the reflective ground; a tiny silhouette stands still before it. The camera pushes in very slowly."
+  ],
+  [
+   "silver-silk",
+   "bytedance/seedance-2.0",
+   "A long ribbon of silver silk floats and ripples slowly through the moonlit sky above the salt flat, catching the moonlight; mist drifts low across the ground; the distant silhouettes stand still. Calm, dreamlike, slow and graceful."
+  ]
+ ],
+ "04-not-yet": [
+  [
+   "banner-avenue",
+   "bytedance/seedance-2.0",
+   "The rows of tall saffron and indigo banners ripple and billow in a strong steady wind along the avenue at blue hour, the cloth rolling in waves; grass and seed fluff blow across the ground; the distant robed silhouettes stand still. The camera pushes slowly forward down the avenue."
+  ]
+ ],
+ "045-i-come-to-me": [
+  [
+   "lanterns",
+   "google/veo-3.1-fast",
+   "Hundreds of small paper lanterns float on the still lavender lake at dusk, their warm flames flickering gently as they drift slowly on the water; small boats glide slowly; soft mist hangs over the water; the stone structure stands far away. The camera drifts slowly forward."
+  ]
+ ],
+ "05-the-first-light": [
+  [
+   "sand-stream",
+   "google/veo-3.1-fast",
+   "Golden sand streams off the sharp dune crest in the wind, glowing in the low sunrise light and flowing in long silky ribbons down the slope; a tiny figure stands on the crest; haze drifts across the distant dunes. The camera pushes in slowly."
+  ],
+  [
+   "dancer-spin",
+   "bytedance/seedance-2.0",
+   "A lone dancer silhouette in a flowing orange dress spins slowly on the dune at sunrise, the dress flaring and rippling, sand lifting around the dancer's feet and glowing in the backlight; golden dust drifts through the air. Graceful slow motion. The camera slowly circles."
+  ]
+ ],
+ "055-i-keep-me": [
+  [
+   "silk-corridor",
+   "bytedance/seedance-2.0",
+   "Long panels of cream and saffron silk hanging in the sunlit terracotta corridor billow and sway gently in a warm breeze, light glowing through the cloth; dust motes float in the sunbeams; a robed figure walks slowly far down the corridor. The camera drifts slowly forward."
+  ],
+  [
+   "garden-court",
+   "google/veo-3.1-fast",
+   "In the sunlit terracotta courtyard the fountain trickles and the water ripples in the round basin, small birds hop and drink at its edge, palm fronds sway gently in the breeze and their shadows move on the walls; the distant robed figures stand still. The camera drifts slowly."
+  ]
+ ],
+ "06-more-than-before": [
+  [
+   "flamingos",
+   "google/veo-3.1-fast",
+   "A flock of pink flamingos flies slowly from left to right low over the turquoise lake at noon, wings beating gracefully, their reflections gliding on the mirror-still water; heat shimmer on the far white shore. The camera tracks slowly with them."
+  ],
+  [
+   "emerald-banners",
+   "bytedance/seedance-2.0",
+   "The tall emerald-green silk banners ripple and billow in the hot desert wind under the noon sun, the glossy cloth rolling in waves and catching the light; the robed figures below stand still; white dust drifts. The camera tilts up slowly."
+  ]
+ ],
+ "07-what-a-life": [
+  [
+   "crimson-silk",
+   "bytedance/seedance-2.0",
+   "A long ribbon of crimson silk floats and ripples slowly across the golden-hour sky above the dancers; the dancer silhouettes sway and turn around the fires; dust and embers drift in the warm light. The camera drifts slowly."
+  ]
+ ]
+}

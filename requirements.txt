@@ -1,0 +1,22 @@
+# songfilm toolkit, Python 3.11, macOS on Apple silicon (mlx-audio needs it).
+# Pinned to the versions verified together on 2026-10-10. Newer torchaudio needs torchcodec to save files;
+# the toolkit writes audio with soundfile, so torchaudio stays at 2.11.
+numpy==2.4.6
+scipy==1.17.1
+soundfile==0.14.0
+librosa==0.11.0
+opencv-python-headless==5.0.0.93
+pillow==12.2.0
+torch==2.12.0
+torchaudio==2.11.0
+demucs==4.0.1
+julius==0.2.8
+mlx-audio==0.4.3
+transformers==5.19.0
+huggingface-hub==2.2.0
+# YouTube upload and release (scripts/youtube): the versions the Life album went up with, 2026-11-28.
+google-api-python-client==2.202.0
+google-auth-oauthlib==1.5.0
+google-auth==2.63.1
+google-auth-httplib2==0.4.4
+httplib2==0.32.1

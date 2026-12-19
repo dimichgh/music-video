@@ -1,0 +1,137 @@
+[
+ {
+  "plate": "world-test",
+  "tags": [
+   "wide",
+   "hero"
+  ]
+ },
+ {
+  "plate": "fog-wall",
+  "tags": [
+   "figure",
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of a vast wall of pale fog standing at the edge of a silver salt flat under the full moon, a single tiny robed figure facing it"
+ },
+ {
+  "plate": "colonnade-low",
+  "tags": [
+   "wide",
+   "hero"
+  ],
+  "prompt": "Low-angle wide shot down the length of a towering sandstone arch colonnade, its arches vanishing into fog, moonlight striping the salt between them"
+ },
+ {
+  "plate": "moon-halo",
+  "tags": [
+   "sky",
+   "sym"
+  ],
+  "prompt": "Extreme wide shot of a huge full moon inside a wide luminous halo ring above a silver salt flat, thin clouds glowing around it"
+ },
+ {
+  "plate": "caravan-shadows",
+  "tags": [
+   "figure"
+  ],
+  "prompt": "Extreme wide shot of a lone caravan of three robed silhouettes and a camel crossing an endless silver salt flat, their long moon shadows stretching beside them"
+ },
+ {
+  "plate": "salt-hex",
+  "tags": [
+   "abstract",
+   "sym"
+  ],
+  "prompt": "Top-down shot of the white salt crust forming giant hexagonal tiles in silver moonlight, a single line of footprints crossing them"
+ },
+ {
+  "plate": "lantern-poles",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Wide shot of a line of small silver lanterns on tall poles leading into fog across the salt flat, each glowing cold white"
+ },
+ {
+  "plate": "silver-silk",
+  "tags": [
+   "abstract",
+   "detail"
+  ],
+  "prompt": "Medium wide shot of a long silver-grey silk banner rippling slowly in the night air above the salt flat, catching the moonlight"
+ },
+ {
+  "plate": "mirror-figure",
+  "tags": [
+   "figure",
+   "sym"
+  ],
+  "prompt": "Wide shot of a lone figure in pale robes standing on a thin sheet of water on the salt flat, perfectly mirrored, the full moon above and below"
+ },
+ {
+  "plate": "arch-fog",
+  "tags": [
+   "hero"
+  ],
+  "prompt": "Wide shot of a single freestanding sandstone arch standing alone in the fog, faint moonlight glowing through it, the salt flat empty around it"
+ },
+ {
+  "plate": "moon-path",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of a path of moonlight shimmering across a wet salt flat toward the horizon, a distant arch in silhouette"
+ },
+ {
+  "plate": "stars-salt",
+  "tags": [
+   "sky"
+  ],
+  "prompt": "Wide shot of a deep star field above the silver salt flat, the Milky Way faint behind thin moonlit clouds"
+ },
+ {
+  "plate": "silver-dunes",
+  "tags": [
+   "wide"
+  ],
+  "prompt": "Extreme wide shot of rolling silver-white gypsum dunes under moonlight, long blue-black shadows, a lone set of footprints"
+ },
+ {
+  "plate": "stone-ring",
+  "tags": [
+   "sym",
+   "figure"
+  ],
+  "prompt": "Top-down shot of a giant circle of pale stones laid on the salt flat in a perfect ring, moonlit, a single figure standing at its centre"
+ },
+ {
+  "plate": "fog-macro",
+  "tags": [
+   "abstract"
+  ],
+  "prompt": "Close-up of fog tendrils curling slowly in moonlight against darkness, silver and pearl"
+ },
+ {
+  "plate": "camel-shadow",
+  "tags": [
+   "detail"
+  ],
+  "prompt": "Wide shot of the long moon shadow of a camel and its robed rider stretched across the silver salt, the travellers themselves at the edge of the frame"
+ },
+ {
+  "plate": "arch-moon",
+  "tags": [
+   "hero",
+   "sym"
+  ],
+  "prompt": "Wide shot of a tall sandstone arch silhouetted against the full moon, the moon perfectly framed inside the arch"
+ },
+ {
+  "plate": "silver-void",
+  "tags": [
+   "wide",
+   "figure"
+  ],
+  "prompt": "Extreme wide shot of the salt flat meeting a sky of soft fog at the horizon so the two blend into one silver void, a tiny figure walking into it"
+ }
+]
