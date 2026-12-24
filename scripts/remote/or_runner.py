@@ -73,6 +73,16 @@ def main():
         sys.stdout.flush()
     elif op == "image":
         print(json.dumps(call("POST", "/chat/completions", key, payload["body"], timeout=600)))
+    elif op == "images":
+        print(json.dumps(call("POST", "/images" + ("/" + arg if arg else ""), key, payload["body"], timeout=600)))
+    elif op == "fetch":
+        if not (arg or "").startswith("https://"):
+            print(json.dumps({"error": "fetch needs an https URL"}))
+            sys.exit(2)
+        req = urllib.request.Request(arg, headers={"User-Agent": "songfilm-runner/0.1"})
+        with urllib.request.urlopen(req, timeout=300) as r:
+            sys.stdout.buffer.write(r.read())
+        sys.stdout.flush()
     elif op == "key":
         print(json.dumps(call("GET", "/key", key, timeout=60)))
     elif op == "credits":

@@ -69,3 +69,13 @@ def download(job: str, dst: Path, timeout: int = 1800) -> None:
         fail(f"remote download of {job} failed", stderr=r.stderr.decode("utf-8", "replace")[-800:])
     tmp.replace(dst)
     log(f"downloaded {dst.name} ({dst.stat().st_size / 1e6:.1f} MB) over ssh")
+
+
+def download_url(url: str, dst: Path, timeout: int = 600) -> None:
+    """Fetch an https URL (a provider's image link) on the relay machine and stream it into dst."""
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    with open(dst, "wb") as fh:
+        r = subprocess.run(_cmd("fetch", url), input=_payload(), stdout=fh, stderr=subprocess.PIPE, timeout=timeout)
+    if r.returncode != 0 or dst.stat().st_size < 1000:
+        dst.unlink(missing_ok=True)
+        fail("remote fetch failed", stderr=r.stderr.decode("utf-8", "replace")[-800:])

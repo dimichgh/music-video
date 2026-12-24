@@ -1,13 +1,13 @@
 # Muse Video 2: what works
 
-Learned on "Frozen Love" (2026-12-17/18): a story film with a shy couple, a frozen snow-globe world and a chorus
+Learned on "Frozen Love" (2026-12-17 to 23, the whole film; how the film was put together: `film-production.md`): a story film with a shy couple, a frozen snow-globe world and a chorus
 flash mob led by a singer. Every rule here came from a take the director judged, and each was checked with the
 critic before they saw it. The project's own notes: `<project>/film/notes/muse.md` and `direction.md`.
 
 ## Access
 
 - **Meta direct** (`muse-video-2.0`, `dev.meta.ai`) needs billing set up on the Meta team; without it every paid call
-  is `402 billing_not_configured`. Muse Image 2 is only there ($0.01 an image).
+  is `402 billing_not_configured`.
 - **OpenRouter** `meta/muse-video-2` works through the SSH relay (`references/providers.md`). Body:
   `{model, prompt, duration (4–30 s), resolution: "720p", aspect_ratio, input_references: [...]}` with
   `{"type":"image_url","image_url":{"url":data}}`, `{"type":"audio_url","audio_url":{"url":"data:audio/wav;base64,..."}}`
@@ -15,12 +15,18 @@ critic before they saw it. The project's own notes: `<project>/film/notes/muse.m
   order. There are no `frame_images`: pass the first frame as a reference image and write "the clip opens directly on
   @Image3". It renders in 3–5 min. **Cost: $0.08 per generated second plus $0.08 per second of input video.** Images
   and audio are free inputs.
+- **Muse Image 2** on OpenRouter: `meta/muse-image-2` on the `/images` endpoint (chat/completions refuses it), $0.01 an
+  image, 2048x1152 at 16:9, 16-57 s. Faces from sheets hold well and edits keep the picture. `muse.py mimage
+  --prompt-file P --out F --ref R ... --aspect 16:9`. It made most of the film's stills.
+- **A reseller** (`--via beat`, BeatAPI, $0.01 a second) gave nearly the same shots from the same prompts and filmed
+  most of the film. Read the caveats in `providers.md` and ask before sending anyone's picture there.
 - **Stills:** gpt-image-2 by the OpenAI API. Prices: a 2048x1152 high sheet costs $0.17, and a 1536x864 high frame
   with 1–2 sheets as references costs $0.14–0.16. gpt-image-2 kept clothes more consistent across sheet views than
   gpt-image-2.6-flare.
 - **Tools** (copy into `<project>/tools/`): `scripts/muse/muse.py` (client: upload, images, video
   submit/poll through OpenRouter, budget gate, ledger), `critic.py` (contact sheet, face close-ups, lens check, lips,
-  beat) and `faces.swift` (Apple Vision face angles and gaze; build with `swiftc -O faces.swift -o bin/faces`).
+  beat, people count), `align_song.py`, `lip_choice.py`, `lip_strip.py`, `cut.py`, `flash.py` and three Swift helpers.
+  The list and how to build them: `scripts/muse/README.md`.
 
 ## The audio copy: exact sound, lip sync, timing
 
@@ -34,19 +40,27 @@ that line, with times from `analysis/words.json` (`0.16-2.02 s: "City lights"`).
 - **A chest-up close-up**, the face about a quarter of the frame's height (about 300 px tall at 720p). In a wide shot
   the singer's face is about 50 px and the lips read as nothing.
 - **The isolated vocal stem alone as `@Audio1`**, copied exactly; remux the master in the edit. Mix plus stems gave
-  smaller mouth shapes.
-- Write "sings ... word for word, with clear, full mouth shapes on every word" and give the lyric times. She can dance
-  from the shoulders (shoulder hits, a head snap on the beat) without hurting the sync.
-- Keep the expression words warm. "Fierce" and "jaw dropping wide" made a teeth-bared snarl on one word.
-- **Judge lip sync by eye, word by word.** Comparing mouth opening with loudness can't see consonant shapes ("sh",
-  "w", spread "ee"): the take the director called perfect scored r −0.13 on it.
-- Watch for words the transcription left without times (`t0: null`). They are still sung, usually in the gap before
-  the next timed word.
+  smaller mouth shapes, and takes with the full song, a move list and per-word times went out of sync.
+- **Get the word times right first.** Transcription times were 0.35 s or more off on 78 of 375 words, by up to 1.5 s on
+  ordinary words, and every prompt written from them put the mouth early. Run `align_song.py` (letter-level alignment)
+  and use `words-aligned.json`. Check low confidence, ad-libs, long held words and the last word of a section by ear.
+- **Use the wording below word for word.** Change only the lyric lines and the sentence about the background. Write
+  phrases ("Hearts on ice,"), not single words. Earlier approved takes said "a bright, confident, joyful look"; on a
+  consonant-heavy line the smile fought the words, so the last approved close-ups dropped "joyful". These additions made
+  it worse: a grin or laughing in the prompt or the start still, "her lips come together on ...", hand gestures on sung words, heavy action behind her, "fierce" (a snarl).
+  "Warm, a little sad" lost the energy.
+- **Film three takes of a line and let the director choose** from numbered takes with sound (`lip_choice.py`).
+- **Never report lip sync from a number.** Loudness, letter shapes and lip closures were each tried as a score, and each
+  rated rejected takes like approved ones. `lip_strip.py` helps find the bad word; the director's eye at full speed is
+  the verdict. The audio copy itself can be measured (`check_take.py`).
+- Small timing repairs: moving the picture by up to 4 frames, or skipping whole frames at the end of one phrase, was
+  accepted on takes that were nearly right. Shifting takes whose mouth shapes were wrong did not save them: retake.
+- Watch for words the transcription left without times (`t0: null`). They are still sung.
 
 ```text
 5-second continuous shot, no cuts.
 References: Lumi from @Image1 is the singer; the clip opens directly on @Image2. @Audio1 is Lumi's voice.
-A medium close-up, chest up: Lumi sings the lyrics of @Audio1 straight into the camera, word for word, with clear, full mouth shapes on every word, jaw dropping wide on the open vowels. She dances from the shoulders as she sings: sharp shoulder hits and a quick head snap on the beat, her ponytail and the fur of her hat swinging, a fierce, confident look in her eyes. Behind her, out of focus, dancers in bright short jackets hit their moves.
+A medium close-up, chest up: Lumi sings the lyrics of @Audio1 straight into the camera, word for word, with clear, full mouth shapes on every word, her mouth opening naturally on the open vowels. She dances from the shoulders as she sings: sharp shoulder hits and a quick head snap on the beat, her ponytail and the fur of her hat swinging, a bright, confident look in her eyes. Behind her, out of focus and in natural proportions, dancers in bright short jackets hit their moves.
 Lyrics in @Audio1:
 0.16-2.02 s: "City lights"
 2.42-4.40 s: "shiver on the window."
@@ -108,6 +122,11 @@ Copy the audio from @Audio1 exactly without any changes.
   shelter post and stays upright".
 - **Breath:** never write breath, steam or vapour, and say "the night air is clear around every face". Muse still
   adds street steam behind heads on its own; the director accepted it as street steam, but never from a mouth.
+- **A small breath is accepted** in live outdoor scenes, but don't prompt for one: "breathes in" makes a plume.
+- **A look is easily too big.** "Turns her head to him" gives a full profile past him: ask for a small turn, the face
+  still half to us, the eyes moved to him. "Looks at the crack" makes two people turn to each other: say "faces stay to
+  the front, straight down".
+- **One timed action per half second or more**, and for hands one action per clip.
 - **Extras with tasks** (an elderly woman looking into her gift bag, a passenger on a phone): never two people alone
   in an empty street.
 - **Slow intimate moves:** give durations ("over 2 s"), not speed words.
@@ -149,7 +168,8 @@ Run `critic.py --clip ID` (or `--image` for a still) and look at its `sheet.jpg`
   face looking down at a phone can flag falsely.
 - **Beat:** motion onsets in the feet band against the beat grid. Read it as a comparison between takes, never as a
   pass mark.
-- **Lips:** inconclusive by design (see above). Judge by eye.
+- **Lips:** ignore the number (see above). The director judges.
+- **People:** `"people": N` in the clip's json lists the seconds where more than N are seen.
 - The checklist (still gate S1–S8, take gate T1–T14) is in the project's `direction.md`. Fix in this order: the still,
   then the prompt, then a re-roll.
 
@@ -162,5 +182,8 @@ Run `critic.py --clip ID` (or `--image` for a still) and look at its `sheet.jpg`
 | A 3 s stare in place of a stolen glance (2 takes) | The glance goes into its own close-up |
 | Dancers grouped by colour, an empty square | An ensemble sheet with individual outfits; a crowd ring with tasks |
 | A "soft" dance | The prompt said "small steps"; use one move a beat with hits between, a short jacket and a performer of 22 |
+| "Lips out of sync" on four takes with new, cleverer wording | Reuse the approved wording exactly; true word times; three takes to choose from |
+| A take with the old fault, although words and stills said otherwise | The old take was sent as the guide video: a guide video wins |
+| The crowd jumps in step, or only claps | See "Crowds and dance" in `film-production.md` |
 | The singer's lip sync was "almost not there" | It was a wide shot: use a chest-up close-up with the vocal stem alone |
 | Casting round 1 was "so ugly" | No stacked flaws; mixed heritage, one feature, flattering light |

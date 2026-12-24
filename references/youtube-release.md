@@ -17,6 +17,9 @@ AI-content label: always on for generated pictures), `madeForKids` false (keeps 
 `playlist`. A Short's description holds `{FULL_URL}` until its film is up; the upload step fills it with the film's
 newest cut.
 
+A second version of the same film gets its own title ("... (Plastic Version)"), says in one line what differs and
+links the main version.
+
 ## Upload
 
 ```bash
@@ -49,6 +52,10 @@ MV_ALBUM=<album> $PY $S/scripts/youtube/record_release.py      # read everything
 `videos.update` replaces the whole part it is given: a status update copies the current values back and re-sends
 `containsSyntheticMedia`, which `videos.list` never returns, so it would otherwise be cleared. Reads right after a
 write can lag by seconds: every tool reads back with retries.
+
+`check_public.py <id or link ...>` asks YouTube without a login whether a stranger can open each video. Run it after
+every release and compare with what the person meant to publish: privacy set by hand in Studio is easy to miss on one. The AI label can't be
+read back through the API; after a change made in Studio, the person checks "Altered content" there.
 
 Life's schedule: the album video and the nine films public on release day; one Short every 2 days at 9:00 AM Pacific
 (17:00 UTC in winter; recompute across daylight saving).

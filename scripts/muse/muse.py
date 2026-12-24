@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Meta Muse (and OpenAI image, for comparison) client for the Frozen Love film. Standard library only.
+"""Meta Muse (and OpenAI image, for comparison) client for a songfilm project. Standard library only.
 
     muse.py upload FILE                                   upload once, cached by sha256 -> file_id
     muse.py image  --prompt-file P --out OUT [--size WxH] [--ref IMG ...] [--n N] --item ID --approved TEXT
@@ -43,6 +43,10 @@ IMAGE_USD = 0.01            # Muse Image 2 per image
 OPENAI_EST = 0.18           # measured: gpt-image-2 2048x1152 high = $0.17-0.18; real cost from usage
 UA = "songfilm-muse/0.1"
 OR_MODEL = "meta/muse-video-2"            # the same model on OpenRouter, reached through the skill's SSH relay
+MIMAGE_MODEL = "meta/muse-image-2"        # Muse Image 2 on OpenRouter, through the same relay
+MIMAGE_USD = 0.01
+BEAT = "https://api.beatapi.io/v1"        # reseller, 720p; docs.beatapi.io, read 2026-12-22; see references/providers.md first
+BEAT_USD_S = 0.01                         # generated seconds only; references are free by its docs
 SKILL = Path(os.environ.get("MUSIC_VIDEO_SKILL", "~/.claude/skills/music-video")).expanduser().resolve()
 SKILL_PY = SKILL / ".venv" / "bin" / "python"
 
@@ -72,6 +76,17 @@ def openai_key() -> str:
                        capture_output=True, text=True)
     if r.returncode or not r.stdout.strip():
         fail("OPENAI_API_KEY not found (env or Keychain service songfilm)")
+    return r.stdout.strip()
+
+
+def beat_key() -> str:
+    if os.environ.get("BEATAPI_API_KEY"):
+        return os.environ["BEATAPI_API_KEY"]
+    r = subprocess.run(["security", "find-generic-password", "-s", "songfilm", "-a", "BEATAPI_API_KEY", "-w"],
+                       capture_output=True, text=True)
+    if r.returncode or not r.stdout.strip():
+        fail("BEATAPI_API_KEY is not in the Keychain (service songfilm)",
+             hint="how to store a key without typing it: references/providers.md, Keys")
     return r.stdout.strip()
 
 
@@ -258,6 +273,62 @@ def cmd_oimage(a) -> None:
     out({"ok": True, "files": files, "real_usd_from_usage": real, "seconds": round(time.time() - t, 1)})
 
 
+def cmd_mimage(a) -> None:
+    """Muse Image 2 on OpenRouter's /images endpoint, always through the SSH relay (references/providers.md). References go inline as data URLs (use the JPG sheets, not 3 MB PNGs)."""
+    prompt = Path(a.prompt_file).read_text().strip()
+    gate(MIMAGE_USD * a.n, a.approved, a.item)
+    body = {"model": MIMAGE_MODEL, "prompt": prompt, "aspect_ratio": a.aspect}
+    if a.size:
+        body["resolution"] = a.size
+    if a.ref:
+        body["input_references"] = [{"type": "image_url", "image_url": {"url": data_url(Path(r))}} for r in a.ref]
+    remote = or_remote()
+    outp = Path(a.out).resolve()
+    outp.parent.mkdir(parents=True, exist_ok=True)
+    files, costs, t = [], [], time.time()
+
+    def shape(x):
+        if isinstance(x, dict):
+            return {k: shape(v) for k, v in x.items()}
+        if isinstance(x, list):
+            return [shape(v) for v in x[:2]]
+        return (x[:60] + "...") if isinstance(x, str) and len(x) > 60 else x
+
+    for k in range(a.n):
+        try:
+            res = remote.call("images", body=body, timeout=600)
+        except Exception as e:  # noqa: BLE001  (the relay raises the skill's HTTPError)
+            ledger({"provider": "openrouter", "model": MIMAGE_MODEL, "scope": "plates", "item": a.item, "est_usd": 0,
+                    "real_usd": 0, "status": "failed", "error": str(e)[:300]})
+            fail(f"muse image refused: {str(e)[:800]}", item=a.item, delivered=files)
+        items = res.get("data") or []
+        cost = (res.get("usage") or {}).get("cost")
+        costs.append(cost if cost is not None else MIMAGE_USD)
+        if not items:
+            ledger({"provider": "openrouter", "model": MIMAGE_MODEL, "scope": "plates", "item": a.item,
+                    "est_usd": MIMAGE_USD, "real_usd": cost, "status": "unparsed", "shape": shape(res)})
+            fail("unexpected response shape", shape=shape(res), item=a.item)
+        for j, d in enumerate(items):
+            if d.get("b64_json"):
+                raw = base64.b64decode(d["b64_json"])
+            elif str(d.get("url", "")).startswith("data:"):
+                raw = base64.b64decode(d["url"].split(",", 1)[1])
+            elif str(d.get("url", "")).startswith("https://"):
+                tmp = outp.with_name(outp.stem + f".part{k}{j}")
+                remote.download_url(d["url"], tmp) if hasattr(remote, "download_url") else fail("image is a link; relay has no fetch", url=d["url"][:120])
+                raw = tmp.read_bytes(); tmp.unlink()
+            else:
+                fail("no image data in item", shape=shape(d), item=a.item)
+            ext = ".png" if raw[:4] == b"\x89PNG" else ".jpg" if raw[:2] == b"\xff\xd8" else ".webp"
+            f = outp.with_suffix(ext) if (k == 0 and j == 0) else outp.with_name(f"{outp.stem}-{k + 1}{'' if j == 0 else f'-{j + 1}'}{ext}")
+            f.write_bytes(raw)
+            files.append(str(f.relative_to(ROOT)))
+    real = round(sum(costs), 4)
+    ledger({"provider": "openrouter", "model": MIMAGE_MODEL, "scope": "plates", "item": a.item,
+            "est_usd": MIMAGE_USD * a.n, "real_usd": real, "status": "delivered", "files": files, "approved": a.approved})
+    out({"ok": True, "files": files, "real_usd": real, "seconds": round(time.time() - t, 1)})
+
+
 # ---------------------------------------------------------------- video
 
 def clip_path(cid: str) -> Path:
@@ -330,7 +401,8 @@ def or_body(c: dict, clip_dir: Path, audio_mode: str) -> tuple[dict, float]:
     rs = [{"type": "image_url", "image_url": {"url": data_url(p)}} for p in ims]
     input_s = 0.0
     for k, p in enumerate(vids):
-        rs.append({"type": "video_url", "video_url": {"url": host_url(p, f"{c['id']}-v{k + 1}{p.suffix}")}})
+        url = data_url(p) if audio_mode == "data" else host_url(p, f"{c['id']}-v{k + 1}{p.suffix}")
+        rs.append({"type": "video_url", "video_url": {"url": url}})
         input_s += ffdur(p)
     for k, p in enumerate(auds):
         url = data_url(p) if audio_mode == "data" else host_url(p, f"{c['id']}-a{k + 1}.wav")
@@ -359,12 +431,73 @@ def video_body(c: dict, clip_dir: Path) -> tuple[dict, float]:
     return body, est
 
 
+def beat_body(c: dict, clip_dir: Path, send: bool) -> tuple[dict, float]:
+    prompt, ims, vids, auds = refs(c, clip_dir)
+    if ims + vids + auds and not (c.get("reseller_ok") or project().get("reseller_ok")):
+        fail("pictures, video and sound go to a reseller only with the director's words in reseller_ok (the clip's json or project.json)")
+    if len(prompt) > 5000:
+        fail(f"prompt is {len(prompt)} characters; BeatAPI takes 5000")
+    if len(ims) + len(vids) + len(auds) > 20:
+        fail("BeatAPI takes 20 references in all")
+
+    def put(p: Path) -> str:
+        if not send:
+            return f"(upload) {p.name}"
+        mime = "audio/wav" if p.suffix.lower() == ".wav" else mimetypes.guess_type(str(p))[0]
+        # a neutral name: nothing about the film goes out with the file
+        q = Path(clip_dir) / f"ref-{hashlib.sha256(p.read_bytes()).hexdigest()[:10]}{p.suffix.lower()}"
+        q.write_bytes(p.read_bytes())
+        try:
+            d = http("POST", f"{BEAT}/files", beat_key(), q.read_bytes(), ctype=mime)
+        finally:
+            q.unlink()
+        url = (d.get("data") or {}).get("url")
+        return url or fail("BeatAPI upload returned no url", response=str(d)[:400])
+    body = {"model": "muse-video-2", "prompt": prompt, "duration": int(c["duration"]), "resolution": "720p",
+            "aspect_ratio": c.get("ratio", "16:9")}
+    for k, ps in (("reference_images", ims), ("reference_videos", vids), ("reference_audios", auds)):
+        if ps:
+            body[k] = [put(p) for p in ps]
+    return body, round(int(c["duration"]) * BEAT_USD_S, 4)
+
+
+def beat_poll(a, c: dict, take: dict) -> None:
+    while True:
+        d = http("GET", f"{BEAT}/tasks/{take['job']}", beat_key()).get("data") or {}
+        st = d.get("status")
+        if st in ("succeeded", "failed", "cancelled") or not a.wait:
+            break
+        time.sleep(max(8, d.get("poll_after_seconds") or 8))
+    take["status"] = st
+    if st == "succeeded":
+        dst = FILM / "clips" / c["id"] / f"take-{take['n']}.mp4"
+        url = d["output"]["media"][0]["url"]
+        if not url.startswith("https://"):
+            fail("result link is not https", url=url[:120])
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=300) as r:  # no key goes here
+            dst.write_bytes(r.read())
+        take.update({"status": "delivered", "file": str(dst.relative_to(FILM)), "usage": d.get("usage")})
+    elif st in ("failed", "cancelled"):
+        take["error"] = f"{d.get('error_code')}: {d.get('error_message')}"
+        ledger({"provider": "beatapi", "model": "muse-video-2", "scope": "clips", "item": c["id"], "take": take["n"],
+                "job": take["job"], "est_usd": -take["est_usd"], "real_usd": None, "status": "credit", "error": take["error"]})
+    save_clip(c)
+    out({"ok": st not in ("failed", "cancelled"), "clip": c["id"], "take": take["n"], "status": take["status"],
+         "file": take.get("file"), "usage": d.get("usage"), "error": take.get("error")})
+
+
 def cmd_video_submit(a) -> None:
     c = load_clip(a.clip)
     clip_dir = FILM / "clips" / c["id"]
     clip_dir.mkdir(parents=True, exist_ok=True)
     via = a.via
-    body, est = video_body(c, clip_dir) if via == "meta" else or_body(c, clip_dir, a.audio)
+    if via == "beat":
+        body, est = beat_body(c, clip_dir, send=False)
+        if not a.dry:
+            gate(est, a.approved, c["id"])
+            body, est = beat_body(c, clip_dir, send=True)
+    else:
+        body, est = video_body(c, clip_dir) if via == "meta" else or_body(c, clip_dir, a.audio)
     if a.dry:
         short = json.loads(json.dumps(body))
         for r in short.get("input_references") or []:
@@ -376,6 +509,11 @@ def cmd_video_submit(a) -> None:
     if via == "meta":
         res = http("POST", f"{API}/videos", meta_key(), body)
         provider, model = "muse", VIDEO_MODEL
+    elif via == "beat":
+        res = http("POST", f"{BEAT}/videos/tasks", beat_key(), body).get("data") or {}
+        if not res.get("id"):
+            fail("BeatAPI returned no task id", response=str(res)[:600])
+        provider, model = "beatapi", "muse-video-2"
     else:
         try:
             res = or_remote().call("submit", body=body)
@@ -402,6 +540,8 @@ def cmd_video_poll(a) -> None:
         fail("no take submitted")
     if take.get("via") == "openrouter":
         return or_poll(a, c, take)
+    if take.get("via") == "beat":
+        return beat_poll(a, c, take)
     key = meta_key()
     while True:
         res = http("GET", f"{API}/videos/{take['job']}", key)
@@ -481,10 +621,15 @@ def main() -> None:
         i.add_argument("--item", required=True); i.add_argument("--approved")
         if name == "oimage":
             i.add_argument("--model", default="gpt-image-2.6-flare"); i.add_argument("--quality", default="high")
+    mi = sub.add_parser("mimage", help="Muse Image 2 on OpenRouter through the SSH relay")
+    mi.add_argument("--prompt-file", required=True); mi.add_argument("--out", required=True)
+    mi.add_argument("--ref", action="append"); mi.add_argument("--n", type=int, default=1)
+    mi.add_argument("--aspect", default="16:9"); mi.add_argument("--size", help="image_config.image_size, e.g. 2K")
+    mi.add_argument("--item", required=True); mi.add_argument("--approved")
     v = sub.add_parser("video"); v.add_argument("action", choices=["submit", "poll"])
     v.add_argument("--clip", required=True); v.add_argument("--approved"); v.add_argument("--wait", action="store_true")
     v.add_argument("--dry", action="store_true")
-    v.add_argument("--via", choices=["openrouter", "meta"], default="openrouter")
+    v.add_argument("--via", choices=["openrouter", "meta", "beat"], default="openrouter")
     v.add_argument("--audio", choices=["data", "host"], default="data",
                    help="audio references as data: URLs, or HTTPS links on the secret-gist host (needs the director's ok)")
     sub.add_parser("spend")
@@ -496,6 +641,8 @@ def main() -> None:
             cmd_image(a)
         elif a.cmd == "oimage":
             cmd_oimage(a)
+        elif a.cmd == "mimage":
+            cmd_mimage(a)
         elif a.cmd == "video":
             cmd_video_submit(a) if a.action == "submit" else cmd_video_poll(a)
         else:

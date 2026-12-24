@@ -6,9 +6,11 @@ entry point; `references/` holds the method and `scripts/` the toolkit (`sf`, th
 visual-album, dance, Muse and YouTube tools).
 
 - **A film for one song:** lyric, story or performance, with measured listening, a storyboard and audit,
-  stills from gpt-image or Midjourney, motion from Veo, Seedance or Meta Muse Video 2 with measured lip sync, and a
+  stills from gpt-image or Midjourney, motion from Veo, Seedance or Meta Muse Video 2 with lip sync, and a
   spend gate.
 - **A visual album:** one world per track, stills moved in code to the measured beat, Shorts and a full-album video.
+- **Story films from generated shots** (`references/film-production.md`): 3D drafts, first and last frames, a continuity
+  list, crowds, free repairs, one edit list for several versions, vertical Shorts.
 - **Muse Video 2 recipes** (`references/muse.md`): lip-synced close-ups, flash-mob dances with energy, realistic
   story acting, casting faces that don't read as AI.
 
@@ -27,4 +29,5 @@ go in `settings.local.json`, which is not committed (`references/providers.md`).
 
 Method adapted from the Claudia wiki and skill (claudia.gallery) by anabology: the six checkpoints, the board audit,
 script-like clip prompts, the clean vocal window and measured lip sync. The visual-album and YouTube tools come from
-the album "Life" by dimasmusic (2026-11). The Muse Video 2 recipes come from the film "Frozen Love" (2026-12).
+the album "Life" by dimasmusic (2026-11). The Muse Video 2
+recipes and the story-film method come from the film ["Frozen Love"](https://youtu.be/iw5h-2lTfHY) (2026-12).

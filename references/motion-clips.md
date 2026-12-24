@@ -47,6 +47,8 @@ policy again. On OpenRouter a motion clip sends the plate as `frame_images`, so 
 
 ## Sung clips: lip sync
 
+This section is Seedance. Muse Video 2 wants a different prompt and is judged differently: `muse.md`.
+
 Seedance copies the reference audio into its own soundtrack, and the mouth follows that soundtrack. So the input is
 not the song but a **clean vocal window**, and success is measured by comparing the take's soundtrack with it.
 

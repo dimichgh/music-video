@@ -78,6 +78,10 @@ vocal energy; words the transcriber missed are placed between their placed neigh
 `gaps[]` (≥ 2 s), `flags[]` (most urgent first: letters, missing, order, gap, verylow, length, lowconf) and
 `take_vs_sheet` (words the take seems to sing differently: the director confirms them by ear).
 
+**Before a lip-sync prompt, align by letter.** These word times are good enough to cut on, not to sing on: on "Frozen
+Love" 78 of 375 were 0.35 s or more off. `scripts/muse/align_song.py` (in the project's `tools/`) writes
+`analysis/words-aligned.json` from the same words and the vocal stem in under a minute. English only: its model knows the letters A-Z.
+
 **beats:** never one BPM. Local tempo from 16 s windows every 2 s, median-filtered into a tempo curve, then dynamic
 programming beat tracking on that curve (tightness 1600, so beats stay regular). Downbeats by two votes: kick energy
 and chord changes (synced on explicit beat boundaries). `analysis/beats.json`: `beats`, `downbeats`, `tempo` (the

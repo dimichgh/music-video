@@ -14,6 +14,8 @@ Numbers:
                 r at lag 0 and the best lag in frames (+ = mouth late); r < 0.15 reads as no sync
   beat          (takes with a song window) motion in the feet band (rows 62-95 %), onset phase against the beat grid:
                 lock 0..1 (below ~0.15 too weak to call) and the mean phase in ms after the beat
+  people        persons counted in each frame (Apple Vision on overlapping tiles, so small far ones count); with "people": N
+                in the clip's json, the seconds where more than N are seen: an unwanted bystander, checked by eye after
   motion        mean frame-difference per second (a fast/slow check against what the prompt asked)
 The judgement itself (posing, explicit acting, breath plumes, empty background, colour-grouped crowd, identity) is
 made by reading sheet.jpg and faces.jpg against notes/direction.md, the critic section.
@@ -32,6 +34,7 @@ from PIL import Image, ImageDraw
 ROOT = Path(__file__).resolve().parent.parent
 FILM = ROOT / "film"
 FACES = ROOT / "tools" / "bin" / "faces"
+PEOPLE = ROOT / "tools" / "bin" / "people"      # built from tools/people.swift
 LENS = dict(yaw=12, pitch=15, gaze=0.08)
 
 
@@ -47,6 +50,19 @@ def frames(src: Path, out: Path, fps: float) -> list[Path]:
 def faces(dirp: Path) -> dict:
     r = subprocess.run([str(FACES), str(dirp)], capture_output=True, text=True)
     return {d["frame"]: d for d in (json.loads(l) for l in r.stdout.splitlines() if l.strip())}
+
+
+def people(dirp: Path, expected: int | None, fps: float) -> dict:
+    r = subprocess.run([str(PEOPLE), str(dirp)], capture_output=True, text=True, check=True)
+    n = [json.loads(l) for l in r.stdout.splitlines() if l.strip()]
+    counts = [len(x["people"]) for x in n]
+    rep = {"min": min(counts, default=0), "max": max(counts, default=0), "expected": expected}
+    if expected is not None:
+        rep["extra_at_s"] = [round(i / fps, 2) for i, c in enumerate(counts) if c > expected]
+        ex = next((x for x in n if len(x["people"]) > expected), None)
+        if ex:  # the boxes of the first such frame, smallest first
+            rep["boxes"] = sorted(([round(v) for v in b[:4]] for b in ex["people"]), key=lambda b: b[2] * b[3])
+    return rep
 
 
 def lens_facing(f: dict) -> bool:
@@ -223,7 +239,7 @@ def main() -> None:
         a1 = np.asarray(Image.open(ps[i - 1]).convert("L").resize((160, 90)), dtype=np.float32)
         a2 = np.asarray(Image.open(ps[i]).convert("L").resize((160, 90)), dtype=np.float32)
         m.append(float(np.abs(a2 - a1).mean()))
-    rep = {"clip": a.clip, "take": t["n"], "lens": tracks(fr, fps),
+    rep = {"clip": a.clip, "take": t["n"], "lens": tracks(fr, fps), "people": people(work / "f4", c.get("people"), fps),
            "motion_per_s": [round(x, 1) for x in m[:: int(fps)]]}
     au = (c.get("audios") or [None])[0]
     if isinstance(au, dict):

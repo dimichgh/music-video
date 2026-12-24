@@ -154,10 +154,14 @@ hands and feet" *(untested)*. Seedance outputs 24 fps natively, so retiming to 2
 - For runs and fights, first-frame mode with a shot-list prompt is the default; the previs is for slow, planned
   camera moves (a push down an aisle, a crane down a fire escape).
 
+Tested on Muse ("Frozen Love"): a draft video carries camera, blocking and hand-offs very well and ruins dance, hands
+and looks. The table is in `film-production.md`.
+
 ## In the edit (free)
 
 - Use the best 1–3 s of each take; vendors who cut Seedance action keep about a third of each clip.
-- A 1.1–1.15× speed-up on a run cures slow-motion drift cheaply (detach the audio first).
+- A 1.1–1.15× speed-up on a run cures slow-motion drift cheaply (detach the audio first). Not on dancers or gestures:
+  their arms read as unnaturally fast.
 - Synthetic handheld shake, grain, a touch of blur and a vignette sell a too-clean take. Tested on c-s127v
   (ffmpeg 8.1; looked at frame by frame, not yet watched in motion):
 

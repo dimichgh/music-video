@@ -82,6 +82,23 @@ Failures that cost time or money, as what you see, why, and the rule each left. 
 | Upscaled footage looks waxy | learned upscalers | Lanczos; generate hero shots at 1080p instead. |
 | Clips come back grey | references pre-graded to monochrome | Colour in; the look goes on in post. |
 
+## A story film with drafts and repairs ("Frozen Love")
+
+| What you see | Why | The rule now |
+|---|---|---|
+| The mouth is early on many lines | the prompt's word times came from the transcription | `align_song.py` before any lip-sync prompt. |
+| "Lips out of sync" on a take whose score was good | every lip score rated rejected takes like approved ones | Never claim sync from a number; numbered takes, the director picks. |
+| Lips look painted | super resolution on the face | Original pixels, light sharpening. |
+| Everyone throws an arm unnaturally fast | a catch-up speed-up of a shot with bodies | Cut to another shot; never speed up people. |
+| People in the vertical Short are stretched | a vertical still made from a 16:9 reference | Vertical crop as the reference, or crop the film. |
+| "Your painting is visible" | code painted snow and hands that move | No pixel repairs on anything that moves. |
+| A lamp jumps sides between cuts | stills made one by one | List the fixed objects; compare all stills of a scene. |
+| The hand changes, or the box leads the hand | nobody wrote which hand holds it | LEFT or RIGHT per shot; the hand visibly holds the thing. |
+| Three skates, an extra person, a ring | looked at the action, not the count | Count on every take. |
+| The street behind the family stands still | locked camera | A separate background clip behind person masks. |
+| A figure changes size in the first second | seen only frame by frame | Check the first second of every take frame by frame. |
+| The approved look got lost in a retake | refilmed the whole shot to fix one detail | Repair the best take; fix only what was named. |
+
 ## Filters, providers, spend
 
 | What you see | Why | The rule now |

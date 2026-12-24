@@ -13,7 +13,7 @@ models as of 2026-10-10; `sf clips models --refresh` reads OpenRouter's live lis
 
 ## Keys
 
-Three names: `OPENAI_API_KEY`, `GEMINI_API_KEY` (a Google AI Studio key; Veo needs the paid tier; `GOOGLE_API_KEY`
+The main names: `OPENAI_API_KEY`, `GEMINI_API_KEY` (a Google AI Studio key; Veo needs the paid tier; `GOOGLE_API_KEY`
 also works) and `OPENROUTER_API_KEY`. The toolkit looks in this order and uses the first it finds:
 
 1. **An environment variable** of that name.
@@ -99,6 +99,20 @@ or the filename (`<user>_<prompt>_<uuid>_<index>.png`). V8.2 by default; `--ar 1
   subject in the image, or its grey look can leak. Unconfirmed until a pilot: the face check in reference mode,
   input-second billing, first-frame fidelity. Sources: OpenRouter docs repo (`openapi/openapi.yaml`,
   video-generation guide), BytePlus ModelArk Seedance 2.0 docs and prompt guides.
+
+## Muse through a reseller (BeatAPI)
+
+`scripts/muse/muse.py video submit --via beat`: `api.beatapi.io/v1`, model `muse-video-2`, 720p, $0.01 a generated
+second against $0.08 at Meta and OpenRouter; references uploaded first, up to 20, prompt up to 5,000 characters. On
+"Frozen Love" (2026-12) the same prompts gave nearly the same shots, lip sync from the vocal stem worked, and reference
+videos and audio were not billed in our tests. Know before you use it:
+
+- As of 2026-12-22 the site did not explain the low price and we found no independent reviews. Keep the prepaid amount
+  small and have a fallback (OpenRouter takes the same clip files).
+- Pictures, voice and song go to one more company. **Ask the person first**, separately for each recognizable face;
+  the tool refuses references without their words in `reseller_ok`. Files are sent under neutral names.
+- It sometimes returns 30 fps clips, and an HTTP 520 on submit may still have been charged: note it, then send again.
+- Key: `BEATAPI_API_KEY`, stored like the others.
 
 ## OpenRouter through another machine
 

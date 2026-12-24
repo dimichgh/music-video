@@ -1,19 +1,21 @@
 ---
 name: music-video
-description: Make music videos and visual albums, and release them on YouTube. Two modes. (1) A film cut to one recording (lyric, story or performance; an existing song, a Suno song or a DAW Pro song) with measured listening, a storyboard with an audit, stills from gpt-image or Midjourney, motion from Veo, Seedance or Meta Muse Video 2 with measured lip sync, a spend gate and six checkpoints where the person decides. (2) A visual album for club music (afro, deep, any house or electronic): a world per track, stills moved in code to the measured beat and phrasing (depth parallax, beat pulses, zoom chains, kaleidoscopes), a few generated clips, a vertical Short per track, and one continuous album video with chapters. Also: splicing a real dance into a film from a faceless grey-box reference (Seedance reference mode) and checking it lands on the beat; YouTube upload that survives dropped or intercepted connections, schedules, releases, re-cuts with every link repointed, credits and album links. Use when asked to turn a song or an album into videos, make visualizers, Shorts or a full-album video, put a dance into a music video, upload or schedule music videos on YouTube, or continue a songfilm or visual-album project.
+description: Make music videos and visual albums, and release them on YouTube. Two modes. (1) A film cut to one recording (lyric, story or performance; an existing song, a Suno song or a DAW Pro song) with measured listening, a storyboard with an audit, stills from gpt-image or Midjourney, motion from Veo, Seedance or Meta Muse Video 2 with lip sync, a spend gate and six checkpoints where the person decides; story films with continuing characters, 3D drafts, continuity checks, free repairs and several versions. (2) A visual album for club music (afro, deep, any house or electronic): a world per track, stills moved in code to the measured beat and phrasing (depth parallax, beat pulses, zoom chains, kaleidoscopes), a few generated clips, a vertical Short per track, and one continuous album video with chapters. Also: splicing a real dance into a film from a faceless grey-box reference (Seedance reference mode) and checking it lands on the beat; YouTube upload that survives dropped or intercepted connections, schedules, releases, re-cuts with every link repointed, credits and album links. Use when asked to turn a song or an album into videos, make visualizers, Shorts or a full-album video, put a dance into a music video, upload or schedule music videos on YouTube, or continue a songfilm or visual-album project.
 ---
 
 # music-video
 
-Music videos made by an agent (the production) with a person (the director) deciding at checkpoints. Built from two
+Music videos made by an agent (the production) with a person (the director) deciding at checkpoints. Built from three
 productions: "I Knew Too Much, a Dead Man Used to Say" (a story film, comic-book cut; the songfilm toolkit, adapted from
 the Claudia skill and wiki by anabology) and the album "Life" by dimasmusic (nine afro and deep house visuals, Shorts,
-a 45-minute album video, a Georgian dance spliced into one film, all released on YouTube). `examples/life/` is that
+a 45-minute album video, a Georgian dance spliced into one film, all released on YouTube) and "Frozen Love" by dimasmusic (a
+story film with two leads, a singer and a flash mob, drafted in 3D and filmed with Muse Video 2). `examples/life/` is the
 album's settings, prompts and recipes, kept as a worked example.
 
 | Mode | When | Read |
 |---|---|---|
 | Film for one song (lyric, story, performance) | a song with words to illustrate or a story to tell; a lead on camera; lip sync | this page, then `references/start.md` |
+| Story film from generated shots | continuing characters, places and props across many scenes; 3D drafts; repairs; several versions | also `references/film-production.md` and `references/muse.md` |
 | Visual album / visualizer | club music, instrumental or vocal; no literal illustration; many tracks with one look | `references/album-house.md` |
 | A real dance in a film | the person brings a dance recording that fits a stretch of the song | `references/dance-reference.md` |
 | Release on YouTube | upload, schedule, go public, replace a cut, credit, link the album | `references/youtube-release.md` |
@@ -46,7 +48,8 @@ every command (`--project`). Run long steps (`listen all`, `clips poll --wait`) 
 1. **Six checkpoints, nothing else asks.** Concept · the song by ear · the lead · the board · prompts before spend ·
    v1. Show one artefact, ask one question with a default, record the answer verbatim (`sf decide`).
 2. **Measured, not eyeballed.** Words timed by alignment and checked by ear before the board; cuts on a beat grid that
-   follows the song's tempo curve; lip sync by comparing audio; spend from the provider's bill.
+   follows the song's tempo curve; the copied audio of a sung take compared with the song (whether the *lips* fit is the
+   director's call, never a score); spend from the provider's bill.
 3. **Every line gets a picture or graphic that explains it** in a lyric film (the default). A story film
    (project.json `film.kind: "story"`) follows story beats cut to the song's sections and hits instead, with no lyrics
    on screen unless the person asks. Either way one through-line device runs through every shot.
@@ -101,7 +104,8 @@ tempo readout is one average, never the grid.
 | The lead's canon, plates, Midjourney and gpt-image | `references/stills.md` |
 | Shots, graphics, story films, cut rhythm, the audit, the board sheet | `references/storyboard.md` |
 | Moving shots, prompts like a script, lip sync | `references/motion-clips.md` |
-| Muse Video 2: access, audio copy, lip sync, flash-mob dance, realistic story acting, faces and casting, the critic | `references/muse.md` |
+| A whole story film: drafts, first and last frames, continuity, crowds, repairs, the edit list, versions, vertical Shorts | `references/film-production.md` |
+| Muse Video 2 and Muse Image 2: access, audio copy, lip sync, flash-mob dance, realistic story acting, faces and casting, the critic | `references/muse.md` |
 | Action, camera moves, cuts inside a clip, coverage, realism in the edit | `references/action-and-camera.md` |
 | Making a song (only when there isn't one) | `references/song.md` |
 | The edit, the renderer, the checks; what is specified but not built (sync check, covers, lyric gate) | `references/roadmap.md` |
